@@ -1,0 +1,14 @@
+[
+  {
+    "title": "create-t3-app",
+    "role": "creator and maintainer",
+    "description": "open-source project for initializing full-stack next.js apps. 24k+ stars, 200+ contributors",
+    "href": "https://create.t3.gg"
+  },
+  {
+    "title": "mini-git",
+    "role": "creator",
+    "description": "simplified version of git from scratch",
+    "href": "https://github.com/nexxeln/mini-git"
+  }
+] 

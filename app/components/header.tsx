@@ -1,22 +1,22 @@
-import { ScrambleText } from "@/components/scramble-text"
+import { ScrambleText } from "./scramble-text"
 import { MapPin, Building2 } from "lucide-react"
 
 export function Header() {
   return (
     <header className="mb-16 space-y-4">
-      <h1 className="text-4xl font-bold mb-4 animate-fade-in text-white">
+      <h1 className="text-2xl font-bold mb-4 animate-fade-in text-white">
         <span className="inline-block">
-          <ScrambleText text="shoubhit dash" />
+          <ScrambleText text="Arnaldo Vera" />
         </span>
       </h1>
       <div className="flex flex-col gap-2 text-gray-400">
         <div className="flex items-center gap-2">
           <MapPin className="w-4 h-4" />
-          chennai, india
+          Barcelona, Spain
         </div>
         <div className="flex items-center gap-2">
           <Building2 className="w-4 h-4" />
-          co-founder and cto @ leapflow
+          Founder @ Sastre // PM @ Schneider Electric
         </div>
       </div>
       <p className="leading-relaxed animate-fade-in-up">

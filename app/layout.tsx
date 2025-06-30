@@ -1,12 +1,12 @@
 import type { Metadata } from "next"
-import { Geist_Mono } from "next/font/google"
+import { Nunito } from "next/font/google"
 import "./globals.css"
 import { Navbar } from "./components/navbar"
 
-const geistMono = Geist_Mono({
+const nunito = Nunito({
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-geist-mono",
+  variable: "--font-nunito",
 })
 
 export const metadata: Metadata = {
@@ -47,7 +47,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistMono.variable} antialiased min-h-screen font-mono`}
+        className={`${nunito.variable} antialiased min-h-screen font-mono`}
       >
         <div className="max-w-4xl mx-auto px-4 py-8">
           <Navbar />

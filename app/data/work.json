@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Sastre",
+    "role": "Founder",
+    "period": "Jan 2025 - present",
+    "description": "Cursor for Marketing, Sales and Product.",
+    "href": "https://sastre.app"
+  },
+  {
+    "title": "Schneider Electric",
+    "role": "Product Manager",
+    "period": "Aug 2024 - present",
+    "description": "Building the Cloud Data Platform for Schneider Electric's IoT products",
+    "href": "https://www.se.com/ww/en/work/campaign/innovation/platform/"
+  },
+  {
+    "title": "MongoDB",
+    "role": "Technical Solutions Consultant - IoT & Automotive",
+    "period": "Feb 2023 - Aug 2024",
+    "description": "Helping customers with their MongoDB deployments and migrations",
+    "href": "https://www.mongodb.com/"
+  }
+] 
