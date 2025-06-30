@@ -33,7 +33,7 @@ export function Navbar() {
         case "v":
           router.push("/videos")
           break
-        case "p":
+        case "f":
           router.push("/photography")
           break
       }
@@ -81,7 +81,7 @@ export function Navbar() {
           href="/photography"
           className="hover:text-accent transition-colors duration-200"
         >
-          [p] photography
+          [f] photography
         </Link>
       </div>
     </nav>

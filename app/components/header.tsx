@@ -19,7 +19,10 @@ export function Header() {
           Founder @ Sastre // PM @ Schneider Electric
         </div>
       </div>
-      <p className="leading-relaxed animate-fade-in-up">
+      <p className="leading-relaxed animate-fade-in-up text-justify">  
+        I like rowing and writing code, but not at the same time.
+      </p>
+      <p className="leading-relaxed animate-fade-in-up text-justify">
       With a foundation in mechanical engineering and an MSc in 
       in data analytics, I specialize in building intelligent, 
       real-world systems that bridge hardware and software. 

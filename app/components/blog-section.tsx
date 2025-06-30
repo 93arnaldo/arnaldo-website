@@ -38,7 +38,7 @@ export function BlogSection() {
         href="/writing"
         className="inline-flex items-center gap-1 mt-6 text-accent hover:underline group"
       >
-        all posts{" "}
+        all writing{" "}
         <ArrowUpRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-1" />
       </Link>
     </section>
