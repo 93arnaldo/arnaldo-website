@@ -1,7 +1,7 @@
 import Link from "next/link"
 import { ArrowUpRight } from "lucide-react"
 
-export type Item = {
+export type WorkItem = {
   title: string
   href: string
   role: string
@@ -9,19 +9,19 @@ export type Item = {
   description: string
 }
 
-type SectionListProps = {
+type WorkListProps = {
   title: string
-  items: Item[]
+  items: WorkItem[]
   viewAllHref?: string
   viewAllText?: string
 }
 
-export function SectionList({
+export function WorkList({
   title,
   items,
   viewAllHref,
   viewAllText,
-}: SectionListProps) {
+}: WorkListProps) {
   return (
     <section className="mb-16 animate-fade-in-up">
       <h2 className="text-md font-bold mb-3 flex items-center text-white">
@@ -35,9 +35,8 @@ export function SectionList({
                 {item.title}
               </h3>
               <p className="text-md text-gray-400 mb-2">
-                {item.role} {item.period && `(${item.period})`}
+                {item.role}{item.period && `, ${item.period}`}
               </p>
-              <p className="text-gray-300">{item.description}</p>
             </Link>
           </div>
         ))}
@@ -53,4 +52,4 @@ export function SectionList({
       )}
     </section>
   )
-}
+} 

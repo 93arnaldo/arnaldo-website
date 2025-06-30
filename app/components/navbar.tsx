@@ -27,6 +27,15 @@ export function Navbar() {
         case "p":
           router.push("/projects")
           break
+        case "j":
+          router.push("/jobs")
+          break
+        case "v":
+          router.push("/videos")
+          break
+        case "p":
+          router.push("/photography")
+          break
       }
     }
 
@@ -55,6 +64,24 @@ export function Navbar() {
           className="hover:text-accent transition-colors duration-200"
         >
           [p] projects
+        </Link>
+        <Link
+          href="/jobs"
+          className="hover:text-accent transition-colors duration-200"
+        >
+          [j] jobs
+        </Link>
+        <Link
+          href="/videos"
+          className="hover:text-accent transition-colors duration-200"
+        >
+          [v] videos
+        </Link>
+        <Link
+          href="/photography"
+          className="hover:text-accent transition-colors duration-200"
+        >
+          [p] photography
         </Link>
       </div>
     </nav>

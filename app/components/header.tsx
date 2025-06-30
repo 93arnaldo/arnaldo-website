@@ -20,10 +20,15 @@ export function Header() {
         </div>
       </div>
       <p className="leading-relaxed animate-fade-in-up">
-        i&apos;m a 19 y/o cs undergrad student. i love building things and
-        solving problems. i enjoy language design, theoretical computer science
-        and i live on the terminal. if i&apos;m not coding, i&apos;m probably
-        doing cardistry, watching movies or obsessing over mechanical keyboards.
+      With a foundation in mechanical engineering and an MSc in 
+      in data analytics, I specialize in building intelligent, 
+      real-world systems that bridge hardware and software. 
+      From developing robotic arms to deploying machine learning models 
+      in manufacturing and mobility, I thrive at the intersection of engineering, 
+      and data.
+
+      When I'm not solving problems, you'll find me experimenting with new tools, 
+      or sketching ideas that bring people and machines closer together.
       </p>
     </header>
   )

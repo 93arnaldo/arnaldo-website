@@ -1,14 +1,61 @@
 [
   {
     "title": "create-t3-app",
+    "description":
+      "cli tool to bootstrap full-stack type-safe next.js applications",
     "role": "creator and maintainer",
-    "description": "open-source project for initializing full-stack next.js apps. 24k+ stars, 200+ contributors",
+    "period": "jun 2022 - present",
+    "achievements": [
+      "grew project to 24k+ github stars",
+      "wrote education blog posts with over 100k views",
+      "maintained comprehensive, up-to-date documentation"
+    ],
+    "technologies": [
+      "typescript",
+      "next.js",
+      "trpc",
+      "prisma",
+      "tailwind css",
+      "auth.js"
+    ],
     "href": "https://create.t3.gg"
   },
   {
     "title": "mini-git",
+    "description": "a simplified implementation of git built from scratch",
     "role": "creator",
-    "description": "simplified version of git from scratch",
+    "period": "jul 2024",
+    "achievements": [
+      "successfully implemented core git commands",
+      "implemented efficient blob storage and compression",
+      "learned about git's internal object model and data structures like merkle trees"
+    ],
+    "technologies": ["go", "sha-1"],
     "href": "https://github.com/nexxeln/mini-git"
+  },
+  {
+    "title": "license-generator",
+    "description": "cli tool to create licenses for your projects",
+    "role": "creator and maintainer",
+    "period": "mar 2022 - present",
+    "achievements": [
+      "grew project to over 3.2k downloads",
+      "built a robust cli interface with fuzzy search",
+      "added support for all github licenses with auto-filling"
+    ],
+    "technologies": ["rust", "github api"],
+    "href": "https://github.com/nexxeln/license-generator"
+  },
+  {
+    "title": "spotify-voice-control",
+    "description": "voice control for spotify through the terminal",
+    "role": "creator",
+    "period": "feb 2022",
+    "achievements": [
+      "integrated spotify web api for seamless, real-time music control",
+      "built voice command system for comprehensive music control including playback, search, and playlist management"
+    ],
+    "technologies": ["python", "spotify api"],
+    "href": "https://github.com/nexxeln/spotify-voice-control"
   }
-] 
+]

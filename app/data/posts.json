@@ -1,7 +1,17 @@
 [
   {
+    "slug": "GPR-optimization",
+    "url": "https://upcommons.upc.edu/handle/2117/109542",
+    "featured": true,
+    "metadata": {
+      "title": "High resolution GPR 3D images optimization",
+      "date": "2017-05-15"
+    }
+  },
+  {
     "slug": "virtual-factory-mongodb-atlas",
     "url": "https://www.mongodb.com/blog/post/modernize-your-factory-operations-build-virtual-factory-mongodb-atlas-five-simple-steps",
+    "featured": false,
     "metadata": {
       "title": "Modernize Your Factory Operations: Build a Virtual Factory with MongoDB Atlas in 5 Simple Steps",
       "date": "2023-06-20"
@@ -10,6 +20,7 @@
   {
     "slug": "computer-vision-inventory-tracking",
     "url": "https://www.mongodb.com/blog/post/real-time-inventory-tracking-computer-vision-atlas",
+    "featured": true,
     "metadata": {
       "title": "Real-Time Inventory Tracking with Computer Vision & MongoDB Atlas",
       "date": "2023-08-01"
@@ -18,6 +29,7 @@
   {
     "slug": "mongodb-alibaba-cloud-autonomous-driving",
     "url": "https://www.mongodb.com/blog/post/how-mongodb-alibaba-cloud-powering-era-autonomous-driving",
+    "featured": false,
     "metadata": {
       "title": "How MongoDB and Alibaba Cloud are Powering the Era of Autonomous Driving",
       "date": "2023-09-11"
@@ -26,6 +38,7 @@
   {
     "slug": "mongodb-OTA",
     "url": "https://www.mongodb.com/library/resources/resource-library/driving-forward-best-practicies-frequent-ota-vehicle-updates",
+    "featured": true,
     "metadata": {
       "title": "Driving Forward: Best Practices for Frequent Over-The-Air Vehicle Updates",
       "date": "2024-01-15"
@@ -34,6 +47,7 @@
   {
     "slug": "mongodb-with-covesa-connected-vehicle",
     "url": "https://www.mongodb.com/blog/post/journey-mongodb-with-covesa-in-connected-vehicle-landscape",
+    "featured": false,
     "metadata": {
       "title": "The Journey of MongoDB with COVESA in the Connected Vehicle Landscape",
       "date": "2024-04-15"
@@ -42,6 +56,7 @@
   {
     "slug": "audio-based-diagnostics-vector-search",
     "url": "https://www.mongodb.com/blog/post/transforming-predictive-maintenance-ai-real-time-audio-based-diagnostics-atlas-vector-search",
+    "featured": true,
     "metadata": {
       "title": "Real-Time Audio-Based Diagnostics with Atlas Vector Search",
       "date": "2024-05-28"

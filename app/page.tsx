@@ -1,25 +1,26 @@
 import { Header } from "./components/header"
-import { Item, SectionList } from "./components/section-list"
+import { WorkList, WorkItem } from "./components/work-list"
+import { ProjectsList, ProjectItem } from "./components/projects-list"
 import { BlogSection } from "./components/blog-section"
 import { LinksSection } from "./components/links-section"
 import workData from "./data/work.json"
 import projectData from "./data/projects.json"
 
-const workItems: Item[] = workData
-const projectItems: Item[] = projectData
+const workItems: WorkItem[] = workData
+const projectItems: ProjectItem[] = projectData
 
 export default function HomePage() {
   return (
     <>
       <Header />
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <SectionList 
-          title="work" 
+        <WorkList 
+          title="jobs" 
           items={workItems} 
-          viewAllHref="/work"
-          viewAllText="all work"
+          viewAllHref="/jobs"
+          viewAllText="all jobs"
         />
-        <SectionList
+        <ProjectsList
           title="projects"
           items={projectItems}
           viewAllHref="/projects"

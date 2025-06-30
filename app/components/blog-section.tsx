@@ -3,6 +3,7 @@ import { ArrowUpRight } from "lucide-react"
 import postsData from "../data/posts.json"
 
 const posts = postsData
+  .filter(post => post.featured === true)
   .sort(
     (a, b) =>
       new Date(b.metadata.date).getTime() - new Date(a.metadata.date).getTime()
@@ -25,7 +26,7 @@ export function BlogSection() {
               rel="noopener noreferrer"
               className="text-gray-200 hover:text-accent transition-colors duration-200"
             >
-              {post.metadata.title.toLowerCase()}
+              {post.metadata.title}
             </Link>
             {/* <span className="text-sm text-gray-400">
               {formatDate(post.metadata.date)}
