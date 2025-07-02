@@ -1,5 +1,4 @@
 import { ProjectItem, ProjectItemComponent } from "../components/projects-list"
-import { ScrambleText } from "../components/scramble-text"
 import projectData from "../data/projects.json"
 import { Metadata } from "next"
 
@@ -7,24 +6,20 @@ const projectItems: ProjectItem[] = projectData
 
 export default function ProjectsPage() {
   return (
-    <main className="animate-fade-in-up">
-      <h1 className="text-4xl font-bold mb-8 text-white">
-        <span className="text-accent mr-2">*</span>
-        <ScrambleText text="projects" />
-      </h1>
+    <div className="max-w-3xl mx-auto px-6 py-16">
+      <div className="mb-2">
+        <h1 className="text-2xl font-bold mb-12 text-white">
+          <span className="text-accent mr-2">*</span>
+          projects
+        </h1>
+      </div>
 
-      <p className="text-gray-400 mb-12 leading-relaxed">
-        here are some of the projects i&apos;ve worked on. i love building tools
-        that make developers&apos; lives easier and exploring new technologies
-        along the way.
-      </p>
-
-      <div className="space-y-12">
+      <div className="space-y-6">
         {projectItems.map((project) => (
           <ProjectItemComponent key={project.title} project={project} />
         ))}
       </div>
-    </main>
+    </div>
   )
 }
 

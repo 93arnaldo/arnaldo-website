@@ -1,11 +1,8 @@
 import Link from "next/link"
-import { ArrowUpRight, ArrowLeft } from "lucide-react"
+import { ArrowUpRight } from "lucide-react"
 import videosData from "../data/videos.json"
 
-const allVideos = videosData.sort(
-  (a, b) =>
-    new Date(b.date).getTime() - new Date(a.date).getTime()
-)
+const allVideos = videosData
 
 function formatDate(dateString: string) {
   return new Date(dateString)

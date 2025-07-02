@@ -1,41 +1,58 @@
 [
   {
-    "title": "create-t3-app",
+    "title": "3-Axis Robotic Arm Control System",
+    "slug": "robotic-arm-control",
+    "shortDescription":
+      "3-axis robotic arm control system for the company Natural Machines Inc.",
     "description":
-      "cli tool to bootstrap full-stack type-safe next.js applications",
-    "role": "creator and maintainer",
-    "period": "jun 2022 - present",
+      ["This was a project for the company Natural Machines Inc. They design, manufacture and sell a fully functional 3D Food Printer called Foodini. The objective of the project was to replicate the movements of the Foodini with a 3-axis robot with the use of the same electronics of the initial machine.\n\nI used Python to develop a program that would take the inputs of the Foodini and translate them to a code that would make the robot move the same way as the Foodini was intended to. This was made with a combination of Linear Algebra and Inverse Kinematics.\n\nFinally, the robot successfully followed the movements from the Foodini and to demonstrate it, I programmed the robot to write the logo of the company with a pen attached to it, as you can see in the images below."],
+    "role": "Creator",
+    "period": "2019",
     "achievements": [
-      "grew project to 24k+ github stars",
-      "wrote education blog posts with over 100k views",
-      "maintained comprehensive, up-to-date documentation"
+      "Successfully replicated the movements of the Foodini with a 3-axis robot",
+      "Programmed the robot to write the logo of the company with a pen attached to it",
+      "Demonstrated the robot's capabilities to the company's CEO and other executives"
     ],
     "technologies": [
-      "typescript",
-      "next.js",
-      "trpc",
-      "prisma",
-      "tailwind css",
-      "auth.js"
+      "Python",
+      "Linear Algebra",
+      "Inverse Kinematics",
+      "3D Printing",
+      "Robotics" 
     ],
     "href": "https://create.t3.gg"
   },
   {
-    "title": "mini-git",
-    "description": "a simplified implementation of git built from scratch",
-    "role": "creator",
-    "period": "jul 2024",
+    "title": "Venezuelan Healthcare System: Bot and Dashboard",
+    "slug": "c4v-bot-hackathon",
+    "shortDescription": "Telegram Chatbot and Tableau Dashboard to inform about the status of Venezuelan hospitals",
+    "description":
+    ["We built this project during the 2020 Data Analytics Hackathon organized by Code for Venezuela and Hult International Business School. The objective hackathon was to create a visualization dashboard to inform about the status of Venezuelan hospitals to the general public and press. The data we had was coming from weekly surveys filled by the hospitals reporting the current status of their services. For example, these hospitals reported their supply levels, if they had outages and how frequently, the beds available, etc. We took these data and created a 3 point system for each service of the hospital: Good, Intermediate or Bad. This data with the hospital and their services score was then uploaded to Big Query to be able to pull it and feed our Tableau Dashboard and our Telegram Chatbot. The project is available on Github: https://github.com/93arnaldo/c4v2020"],
+    "role": "Team Lead",
+    "period": "2020",
     "achievements": [
-      "successfully implemented core git commands",
-      "implemented efficient blob storage and compression",
-      "learned about git's internal object model and data structures like merkle trees"
+      "Successfully created a Telegram Chatbot to inform about the status of Venezuelan hospitals",
+      "Successfully created a Tableau Dashboard to inform about the status of Venezuelan hospitals",
+      "Successfully uploaded the data to Big Query to be able to pull it and feed our Tableau Dashboard and our Telegram Chatbot"
     ],
-    "technologies": ["go", "sha-1"],
-    "href": "https://github.com/nexxeln/mini-git"
+    "technologies": ["Python", "Tableau", "Telegram Bot", "Big Query"],
+    "href": "https://github.com/93arnaldo/c4v2020"
   },
   {
     "title": "license-generator",
-    "description": "cli tool to create licenses for your projects",
+    "slug": "license-generator",
+    "shortDescription": "cli tool to create licenses for your projects",
+    "description":
+    ["This was a project for the company Natural Machines Inc. They design,", 
+    "manufacture and sell a fully functional 3D Food Printer called Foodini.", 
+    "The objective of the project was to replicate the movements of the Foodini", 
+    "with a 3-axis robot with the use of the same electronics of the initial machine.", 
+    "I used Python to develop a program that would take the inputs of the Foodini", 
+    "and translate them to a code that would make the robot move the same way as ",  
+    "the Foodini was intended to. This was made with a combination of Linear Algebra",  
+    "and Inverse Kinematics. Finally, the robot successfully followed the movements ", 
+    "from the Foodini and to demonstrate it, I programmed the robot to write the logo ", 
+    "of the company with a pen attached to it, as you can see in the images below."],
     "role": "creator and maintainer",
     "period": "mar 2022 - present",
     "achievements": [
@@ -45,17 +62,5 @@
     ],
     "technologies": ["rust", "github api"],
     "href": "https://github.com/nexxeln/license-generator"
-  },
-  {
-    "title": "spotify-voice-control",
-    "description": "voice control for spotify through the terminal",
-    "role": "creator",
-    "period": "feb 2022",
-    "achievements": [
-      "integrated spotify web api for seamless, real-time music control",
-      "built voice command system for comprehensive music control including playback, search, and playlist management"
-    ],
-    "technologies": ["python", "spotify api"],
-    "href": "https://github.com/nexxeln/spotify-voice-control"
   }
 ]

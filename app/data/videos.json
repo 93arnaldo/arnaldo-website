@@ -8,6 +8,14 @@
       "href": "https://www.youtube.com/watch?v=Qh1RMbdDwZc&list=PLepmM5Gcxwq9Upw3l2NIN-8sjH9W74Oqx&ab_channel=MongoDB"
     },
     {
+      "title": "Leveraging Vector Search for Root Cause Diagnostics (with MongoDB and AWS)",
+      "type": "demo video",
+      "date": "2025-01-13",
+      "place": "Barcelona, Spain",
+      "description": "Leveraging Vector Search for Root Cause Diagnostics",
+      "href": "https://www.youtube.com/watch?v=aQNFAjJVDpY&list=PLepmM5Gcxwq9Upw3l2NIN-8sjH9W74Oqx&index=3&ab_channel=MongoDB"
+      },
+    {
     "title": "Developer Jumpstart: The Virtual Factory with IoT, AI, VR and MongoDB",
     "type": "conference",
     "date": "2023-08-17",
@@ -15,19 +23,12 @@
     "description": "Developer Jumpstart: The Virtual Factory with IoT, AI, VR and MongoDB",
     "href": "https://www.youtube.com/watch?v=4SwmNLD1SjQ&list=PLepmM5Gcxwq9Upw3l2NIN-8sjH9W74Oqx&index=2&ab_channel=MongoDB"
     },
-    {
-        "title": "Leveraging Vector Search for Root Cause Diagnostics (with MongoDB and AWS)",
-        "type": "demo video",
-        "date": "2025-01-13",
-        "place": "Barcelona, Spain",
-        "description": "Leveraging Vector Search for Root Cause Diagnostics",
-        "href": "https://www.youtube.com/watch?v=aQNFAjJVDpY&list=PLepmM5Gcxwq9Upw3l2NIN-8sjH9W74Oqx&index=3&ab_channel=MongoDB"
-        },
+
     {
         "title": "Building a Connected Value Chain with MongoDB and AWS",
         "type": "demo video",
         "date": "2024-04-04",
-        "place": "IAA Mobility - Munich, Germany",
+        "place": "IAA Mobility 2023 - Munich, Germany",
         "description": "Building a Connected Value Chain with MongoDB and AWS",
         "href": "https://www.youtube.com/watch?v=aqQmb5O53OQ&list=PLepmM5Gcxwq9Upw3l2NIN-8sjH9W74Oqx&index=5&ab_channel=MongoDB"
         }

@@ -3,7 +3,9 @@ import { ArrowUpRight } from "lucide-react"
 
 export type ProjectItem = {
   title: string
-  description: string
+  slug: string
+  shortDescription: string
+  description: string[]
   role: string
   period: string
   achievements: string[]
@@ -32,11 +34,11 @@ export function ProjectsList({
       <div className="space-y-8">
         {items.map((item, index) => (
           <div key={item.title} className="group">
-            <Link href={item.href} target="_blank">
+            <Link href={`/projects/${item.slug}`}>
               <h3 className="text-md font-semibold mb-1 text-white group-hover:text-accent transition-colors duration-200">
                 {item.title}
               </h3>
-              <p className="text-gray-300">{item.description}</p>
+              <p className="text-gray-300">{item.shortDescription}</p>
             </Link>
           </div>
         ))}
@@ -56,51 +58,45 @@ export function ProjectsList({
 
 export function ProjectItemComponent({ project }: { project: ProjectItem }) {
   return (
-    <div className="border border-gray-800 rounded-lg p-6 hover:border-gray-700 transition-colors duration-200 group">
-      <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between mb-4">
-        <div className="flex-1">
-          <Link href={project.href} target="_blank" className="group-hover:text-accent transition-colors duration-200">
-            <h3 className="text-xl font-semibold text-white mb-2 flex items-center gap-2">
+    <Link
+      href={`/projects/${project.slug}`}
+      className="block"
+    >
+      <article className="border-b border-gray-800 pb-6 last:border-b-0 group cursor-pointer hover:bg-gray-900/20 hover:outline hover:outline-1 hover:outline-accent rounded-sm p-3 -m-3">
+        <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+          <div className="flex-1">
+            <h3 className="text-md font-medium text-gray-200 group-hover:text-accent transition-colors duration-200">
               {project.title}
-              <ArrowUpRight className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity duration-200" />
             </h3>
-          </Link>
-          <p className="text-gray-300 mb-2">{project.description}</p>
-          <div className="flex flex-col sm:flex-row sm:items-center gap-2 text-sm text-gray-400">
-            <span>{project.role}</span>
-            <span className="hidden sm:block">•</span>
-            <span>{project.period}</span>
+            <p className="text-gray-300 mt-1">{project.shortDescription}</p>
+            <div className="flex flex-col sm:flex-row sm:items-center gap-2 text-sm text-gray-400 mt-1">
+              <span>{project.role}</span>
+              <span className="hidden sm:block">•</span>
+              <span>{project.period}</span>
+            </div>
+            
+
+            {project.technologies && project.technologies.length > 0 && (
+              <div className="mt-3">
+                <h4 className="text-sm font-medium text-gray-300 mb-1">Technologies</h4>
+                <div className="flex flex-wrap gap-1">
+                  {project.technologies.map((tech, index) => (
+                    <span
+                      key={index}
+                      className="px-2 py-0.5 text-xs bg-gray-800 text-gray-300 rounded border border-gray-700"
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+          <div className="flex items-center gap-3 sm:gap-4 sm:mt-0 mt-2">
+            <ArrowUpRight className="w-4 h-4 text-accent opacity-0 group-hover:opacity-100 transition-all duration-200 group-hover:translate-x-1 group-hover:-translate-y-1" />
           </div>
         </div>
-      </div>
-
-      <div className="space-y-4">
-        <div>
-          <h4 className="text-sm font-medium text-gray-300 mb-2">Key Achievements</h4>
-          <ul className="space-y-1">
-            {project.achievements.map((achievement, index) => (
-              <li key={index} className="text-sm text-gray-400 flex items-start gap-2">
-                <span className="text-accent mt-1">•</span>
-                <span>{achievement}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        <div>
-          <h4 className="text-sm font-medium text-gray-300 mb-2">Technologies</h4>
-          <div className="flex flex-wrap gap-2">
-            {project.technologies.map((tech, index) => (
-              <span
-                key={index}
-                className="px-2 py-1 text-xs bg-gray-800 text-gray-300 rounded-md border border-gray-700"
-              >
-                {tech}
-              </span>
-            ))}
-          </div>
-        </div>
-      </div>
-    </div>
+      </article>
+    </Link>
   )
 } 
