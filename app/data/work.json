@@ -6,17 +6,19 @@
     "description": "Cursor for Marketing, Sales and Product.",
     "href": "https://sastre.app",
     "achievements": [
-      "grew project to 24k+ github stars",
-      "wrote education blog posts with over 100k views",
-      "maintained comprehensive, up-to-date documentation"
+      "successfully launched the product",
+      "working with design partners to define the product roadmap",
+      "implilmented multi-agent workflow to serve marketing and sales teams"
     ],
     "technologies": [
       "typescript",
       "next.js",
-      "trpc",
-      "prisma",
       "tailwind css",
-      "auth.js"
+      "shadcn",
+      "clerk",
+      "liveblocks",
+      "databricks",
+      "mongodb"
     ]
   },
   {
@@ -26,37 +28,31 @@
     "description": "Building the Cloud Data Platform for Schneider Electric's IoT products",
     "href": "https://www.se.com/ww/en/work/campaign/innovation/platform/",
     "achievements": [
-      "grew project to 24k+ github stars",
-      "wrote education blog posts with over 100k views",
-      "maintained comprehensive, up-to-date documentation"
+      "on the works... :)"
     ],
     "technologies": [
-      "typescript",
-      "next.js",
-      "trpc",
-      "prisma",
-      "tailwind css",
-      "auth.js"
+      "mostly people and process management"
     ]
   },
   {
     "title": "MongoDB",
     "role": "Technical Solutions Consultant",
     "period": "Feb 2023 - Aug 2024",
-    "description": "Helping customers with their MongoDB deployments and migrations",
+    "description": "SME for MongoDB in the Manufacturing & Automotive Industry",
     "href": "https://www.mongodb.com/",
     "achievements": [
-      "grew project to 24k+ github stars",
-      "wrote education blog posts with over 100k views",
-      "maintained comprehensive, up-to-date documentation"
+      "Led/Architected the development of 5 software solutions for MongoDB in Manufacturing & Automotive",
+      "Helped drive sales by providing technical expertise and support to the sales team",
+      "Authored 5 blogs, 1 white paper and recorded several youtube videos acumululating several thousands of views"
     ],
     "technologies": [
+      "mongodb",
       "typescript",
-      "next.js",
-      "trpc",
-      "prisma",
-      "tailwind css",
-      "auth.js"
+      "swift",
+      "node",
+      "C#",
+      "python",
+      "aws stack"
     ]
   }
 ] 
