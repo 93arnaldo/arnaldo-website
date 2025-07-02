@@ -31,11 +31,11 @@
     "role": "Team Lead",
     "period": "2020",
     "achievements": [
-      "Successfully created a Telegram Chatbot to inform about the status of Venezuelan hospitals",
-      "Successfully created a Tableau Dashboard to inform about the status of Venezuelan hospitals",
-      "Successfully uploaded the data to Big Query to be able to pull it and feed our Tableau Dashboard and our Telegram Chatbot"
+      "Awarded with 1st place in the Hackathon",
+      "Created a Telegram Chatbot to inform about the status of Venezuelan hospitals",
+      "Created a Tableau Dashboard to inform about the status of Venezuelan hospitals"
     ],
-    "technologies": ["Python", "Tableau", "Telegram Bot", "Big Query"],
+    "technologies": ["Python", "Tableau", "Telegram Bot"],
     "href": "https://github.com/93arnaldo/c4v2020"
   }
 ]
