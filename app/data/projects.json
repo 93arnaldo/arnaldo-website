@@ -20,7 +20,7 @@
       "3D Printing",
       "Robotics" 
     ],
-    "href": "https://create.t3.gg"
+    "href": ""
   },
   {
     "title": "Venezuelan Healthcare System: Bot and Dashboard",
@@ -61,6 +61,6 @@
       "added support for all github licenses with auto-filling"
     ],
     "technologies": ["rust", "github api"],
-    "href": "https://github.com/nexxeln/license-generator"
+    "href": ""
   }
 ]

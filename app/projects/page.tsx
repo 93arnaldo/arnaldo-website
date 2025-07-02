@@ -26,11 +26,4 @@ export default function ProjectsPage() {
 export const metadata: Metadata = {
   title: "Projects",
   description: "Some of the projects I've worked on.",
-  openGraph: {
-    images: [
-      {
-        url: "https://www.nexxel.dev/og/home?title=projects",
-      },
-    ],
-  },
 }

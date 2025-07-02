@@ -23,7 +23,6 @@ export const metadata: Metadata = {
     siteName: "Arnaldo Vera",
     locale: "en_US",
     type: "website",
-    // images: ["https://www.nexxel.dev/og/home"],
   },
   robots: {
     index: true,

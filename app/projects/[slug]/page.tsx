@@ -32,13 +32,6 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   return {
     title: `${project.title} - Projects`,
     description: project.shortDescription,
-    openGraph: {
-      images: [
-        {
-          url: `https://www.nexxel.dev/og/home?title=${encodeURIComponent(project.title)}`,
-        },
-      ],
-    },
   }
 }
 
