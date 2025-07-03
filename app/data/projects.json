@@ -104,5 +104,130 @@
         }
       ]
     }
+  },
+  {
+    "title": "iOS app using Swift to connect to MongoDB with a vehicle simulator",
+    "slug": "mongodb-vehicle-simulator",
+    "shortDescription": "iOS app using Swift to connect to MongoDB with a vehicle simulator",
+    "description":
+    ["Created an iOS app using Swift to connect to MongoDB with a vehicle simulator as digital twin"],
+    "role": "Creator/Developer",
+    "period": "2023",
+    "achievements": [
+      "Created an iOS app using Swift to connect to MongoDB with a vehicle simulator",
+      "Created a vehicle simulator using Unity",
+      "Created a MongoDB database to store the vehicle data"
+    ],
+    "technologies": [
+    "Swift", 
+    "MongoDB",
+    "Unity",
+    "Git",
+    "AWS",
+    "iOS",
+    "SwiftUI"],
+    "href": "https://github.com/mongodb-industry-solutions/Vehicle-Digital-Twin-Feedback-Loop",
+    "media": {
+      "heroVideo": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/hackathon_telegram_bot-1_dvd-mvCxE5Ie9IaQcdSMMAMdTEe7KlJwVN.mp4",
+      "gallery": [
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/whatsapp-image-2020-02-18-at-5.20.01-pm-qVll6HFb1ah3qRS5QBQ2h7J0sIOUD6.jpeg",
+          "type": "image",
+          "caption": "1st place award"
+        },
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/hackathon-presentation-buanRGdnKuJxTvUlyBBMhddjveHfn2.mp4",
+          "type": "video",
+          "caption": "We launched the bot during the hackathon for everyone to use"
+        },
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/img_7428-7LNZfdfDleewn7kWPEBeRGtQa3BfTg.jpg",
+          "type": "image",
+          "caption": "Presenting the project to the judges"
+        },
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/img_7275-CNFmB3THwHyRuhP9bjuBkmceKxWbeD.jpg",
+          "type": "image",
+          "caption": "During the hackathon"
+        }
+      ]
+    }
+  },
+  {
+    "title": "Real-Time Audio-Based AI Diagnostics",
+    "slug": "mongodb-audio-diagnostics",
+    "shortDescription": "Leveraging MongoDB Atlas Vector Search for real-time audio diagnostics.",
+    "description":
+    ["Leveraging MongoDB Atlas Vector Search for real-time audio diagnostics."],
+    "role": "Creator/Developer",
+    "period": "2024",
+    "achievements": [
+      "Leveraged MongoDB Atlas Vector Search for real-time audio diagnostics",
+      "Developed a real-time audio-based AI diagnostics system",
+      "Improved vehicle diagnostics accuracy and efficiency"
+    ],
+    "technologies": [
+    "MongoDB",
+    "Python",
+    "AWS",
+    "Git"],
+    "href": "https://www.mongodb.com/docs/atlas/architecture/current/solutions-library/audio-based-AI-diagnostics/",
+    "media": {
+      "heroVideo": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/hackathon_telegram_bot-1_dvd-mvCxE5Ie9IaQcdSMMAMdTEe7KlJwVN.mp4",
+      "gallery": [
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/whatsapp-image-2020-02-18-at-5.20.01-pm-qVll6HFb1ah3qRS5QBQ2h7J0sIOUD6.jpeg",
+          "type": "image",
+          "caption": "1st place award"
+        },
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/hackathon-presentation-buanRGdnKuJxTvUlyBBMhddjveHfn2.mp4",
+          "type": "video",
+          "caption": "We launched the bot during the hackathon for everyone to use"
+        },
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/img_7428-7LNZfdfDleewn7kWPEBeRGtQa3BfTg.jpg",
+          "type": "image",
+          "caption": "Presenting the project to the judges"
+        },
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/img_7275-CNFmB3THwHyRuhP9bjuBkmceKxWbeD.jpg",
+          "type": "image",
+          "caption": "During the hackathon"
+        }
+      ]
+    }
+  },
+  {
+    "title": "Acoustic Based Real Time Diagnosis for machines using Vector Search",
+    "slug": "automotive-acoustic-diagnostics",
+    "shortDescription": "Acoustic Based Real Time Diagnosis for machines using Vector Search",
+    "description":
+    ["Acoustic Based Real Time Diagnosis for machines using Vector Search"],
+    "role": "Creator/Developer",
+    "period": "2024",
+    "achievements": [
+      "Leveraged MongoDB Atlas Vector Search for real-time audio diagnostics",
+      "Developed a real-time audio-based AI diagnostics system",
+      "Improved vehicle diagnostics accuracy and efficiency",
+      "Created a real-time audio-based AI diagnostics system",
+      "Improved vehicle diagnostics accuracy and efficiency"
+    ],
+    "technologies": [
+    "MongoDB",
+    "Python",
+    "AWS",
+    "Git"],
+    "href": "https://github.com/mongodb-industry-solutions/automotive-acoustic-diagnostics",
+    "media": {
+      "heroVideo": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/hackathon_telegram_bot-1_dvd-mvCxE5Ie9IaQcdSMMAMdTEe7KlJwVN.mp4",
+      "gallery": [
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/whatsapp-image-2020-02-18-at-5.20.01-pm-qVll6HFb1ah3qRS5QBQ2h7J0sIOUD6.jpeg",
+          "type": "image",
+          "caption": "1st place award"
+        }
+      ]
+    }
   }
 ]
