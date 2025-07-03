@@ -18,9 +18,43 @@
       "Linear Algebra",
       "Inverse Kinematics",
       "3D Printing",
-      "Robotics" 
+      "Robotics",
+      "Pronterface",
+      "3D Printing",
+      "Electronics",
+      "Servo Motors"
     ],
-    "href": ""
+    "href": "",
+    "media": {
+      "heroVideo": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/natural-machines/video-robot-2_dvd-YnqYUCBKqSHIxcbFNeZcMDmXtN1WWD.mp4",
+      "gallery": [
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/natural-machines/robot-full-eZcq7Lfpk663M0fZ6BtGvNzyyahnvu.webp",
+          "type": "image",
+          "caption": "Natural Machines Foodini 3D Food Printer interface screenshot"
+        },
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/natural-machines/robot-control-sKmprIJTreoF1NG59amjzWZFSKLrUM.mp4",
+          "type": "video",
+          "caption": "Natural Machines Foodini 3D Food Printer interface screenshot"
+        },
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/natural-machines/electronics-robot-OPLeZc7HpI3nXuj8TUuaOstTxzoGbq.jpeg",
+          "type": "image",
+          "caption": "Robotic arm writing company's logo"
+        },
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/natural-machines/robot-writing-j98iRW16OuHckoSKzvDYZWVSXlnDQc.webp",
+          "type": "image",
+          "caption": "Robotic arm writing company's logo"
+        },
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/natural-machines/robot180-03QAEhzd0TqEHStp0SvL2yMRrTtfQD.mp4",
+          "type": "video",
+          "caption": "Natural Machines Foodini 3D Food Printer interface screenshot"
+        }
+      ]
+    }
   },
   {
     "title": "Venezuelan Healthcare System: Bot and Dashboard",
@@ -35,7 +69,40 @@
       "Created a Telegram Chatbot to inform about the status of Venezuelan hospitals",
       "Created a Tableau Dashboard to inform about the status of Venezuelan hospitals"
     ],
-    "technologies": ["Python", "Tableau", "Telegram Bot"],
-    "href": "https://github.com/93arnaldo/c4v2020"
+    "technologies": [
+    "Python", 
+    "Tableau", 
+    "Telegram Bot",
+    "Git",
+    "Big Query",
+    "pandas",
+    "numpy",
+    "matplotlib"],
+    "href": "https://github.com/93arnaldo/c4v2020",
+    "media": {
+      "heroVideo": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/hackathon_telegram_bot-1_dvd-mvCxE5Ie9IaQcdSMMAMdTEe7KlJwVN.mp4",
+      "gallery": [
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/whatsapp-image-2020-02-18-at-5.20.01-pm-qVll6HFb1ah3qRS5QBQ2h7J0sIOUD6.jpeg",
+          "type": "image",
+          "caption": "1st place award"
+        },
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/hackathon-presentation-buanRGdnKuJxTvUlyBBMhddjveHfn2.mp4",
+          "type": "video",
+          "caption": "We launched the bot during the hackathon for everyone to use"
+        },
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/img_7428-7LNZfdfDleewn7kWPEBeRGtQa3BfTg.jpg",
+          "type": "image",
+          "caption": "Presenting the project to the judges"
+        },
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/img_7275-CNFmB3THwHyRuhP9bjuBkmceKxWbeD.jpg",
+          "type": "image",
+          "caption": "During the hackathon"
+        }
+      ]
+    }
   }
 ]

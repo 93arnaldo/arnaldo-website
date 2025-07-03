@@ -19,6 +19,18 @@ const nextConfig: NextConfig = {
         port: "",
         pathname: "/a/09ir0bgwfb/**",
       },
+      {
+        protocol: "https",
+        hostname: "*.public.blob.vercel-storage.com",
+        port: "",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
+        hostname: "6jqlinwweul2doqr.public.blob.vercel-storage.com",
+        port: "",
+        pathname: "/**",
+      },
     ],
   },
 }

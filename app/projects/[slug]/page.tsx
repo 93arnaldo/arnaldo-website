@@ -1,11 +1,13 @@
 import { notFound } from "next/navigation"
 import Link from "next/link"
+import Image from "next/image"
 import { ArrowUpLeft, ExternalLink } from "lucide-react"
 import { ProjectItem } from "../../components/projects-list"
-import projectData from "../../data/projects.json"
 import { Metadata } from "next"
 
-const projectItems: ProjectItem[] = projectData
+// Import projects data
+import projectsJson from "../../data/projects.json"
+const projectItems = projectsJson as ProjectItem[]
 
 // Get project by slug
 function getProjectBySlug(slug: string): ProjectItem | undefined {
@@ -68,6 +70,49 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
         </div>
       </div>
 
+      {/* Hero Media */}
+      {(project.media?.heroImage || project.media?.heroVideo) && (
+        <div className="mb-8">
+          <div className="relative aspect-video rounded-lg overflow-hidden">
+            {project.media?.heroVideo ? (
+              <video
+                src={project.media.heroVideo}
+                autoPlay
+                loop
+                muted
+                playsInline
+                className="w-full h-full object-cover rounded-lg"
+                preload="auto"
+              >
+                Your browser does not support the video tag.
+              </video>
+            ) : project.media?.heroImage ? (
+              <Image
+                src={project.media.heroImage}
+                alt={`${project.title} hero image`}
+                fill
+                className="object-cover"
+                priority
+              />
+            ) : null}
+          </div>
+        </div>
+      )}
+
+      {/* External link */}
+      <div className="mt-8 mb-6">
+        <Link
+          href={project.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sm inline-flex items-center gap-2 px-3 py-1 bg-accent text-black font-medium rounded-md hover:bg-accent/90 transition-colors duration-200"
+        >
+          View Project
+          <ExternalLink className="w-4 h-4" />
+        </Link>
+      </div>
+
+
       {/* Project description */}
       {project.description && project.description.length > 0 && (
         <div className="mb-8">
@@ -122,20 +167,46 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
         </div>
       )}
 
-      
-
-      {/* External link */}
-      <div className="mt-12">
-        <Link
-          href={project.href}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-sm inline-flex items-center gap-2 px-4 py-2 bg-accent text-black font-medium rounded-md hover:bg-accent/90 transition-colors duration-200"
-        >
-          View Project
-          <ExternalLink className="w-4 h-4" />
-        </Link>
-      </div>
+        {/* Media Gallery */}
+        {project.media?.gallery && project.media.gallery.length > 0 && (
+        <div className="mb-8">
+          <h2 className="text-md font-semibold text-white mb-4">
+            <span className="text-accent mr-2">*</span>
+            Project Gallery
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-1 gap-4">
+            {project.media.gallery.map((item, index) => (
+              <div key={index} className="group">
+                {item.type === 'image' ? (
+                  <div className="relative aspect-video rounded-lg overflow-hidden">
+                    <Image
+                      src={item.url}
+                      alt={item.caption || `${project.title} image ${index + 1}`}
+                      fill
+                      className="object-cover transition-transform duration-300 group-hover:scale-105"
+                    />
+                  </div>
+                ) : (
+                  <div className="relative aspect-video rounded-lg overflow-hidden">
+                    <video
+                      src={item.url}
+                      controls
+                      className="w-full h-full object-cover rounded-lg"
+                      preload="metadata"
+                    >
+                      Your browser does not support the video tag.
+                    </video>
+                  </div>
+                )}
+                {item.caption && (
+                  <p className="text-sm text-gray-400 mt-2">{item.caption}</p>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+    
     </div>
   )
 } 

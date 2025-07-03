@@ -11,6 +11,17 @@ export type ProjectItem = {
   achievements: string[]
   technologies: string[]
   href: string
+  media?: {
+    heroImage?: string
+    heroVideo?: string
+    images?: string[]
+    videos?: string[]
+    gallery?: Array<{
+      url: string
+      type: 'image' | 'video'
+      caption: string
+    }>
+  }
 }
 
 type ProjectsListProps = {

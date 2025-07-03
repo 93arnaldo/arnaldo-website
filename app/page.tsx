@@ -6,8 +6,8 @@ import { LinksSection } from "./components/links-section"
 import workData from "./data/work.json"
 import projectData from "./data/projects.json"
 
-const workItems: WorkItem[] = workData
-const projectItems: ProjectItem[] = projectData
+const workItems = workData as WorkItem[]
+const projectItems = projectData as ProjectItem[]
 
 export default function HomePage() {
   return (

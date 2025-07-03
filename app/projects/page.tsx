@@ -2,7 +2,7 @@ import { ProjectItem, ProjectItemComponent } from "../components/projects-list"
 import projectData from "../data/projects.json"
 import { Metadata } from "next"
 
-const projectItems: ProjectItem[] = projectData
+const projectItems = projectData as ProjectItem[]
 
 export default function ProjectsPage() {
   return (
