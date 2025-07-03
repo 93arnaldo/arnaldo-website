@@ -31,17 +31,17 @@
         {
           "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/natural-machines/robot-full-eZcq7Lfpk663M0fZ6BtGvNzyyahnvu.webp",
           "type": "image",
-          "caption": "Robotic arm overview"
+          "caption": "Robotic arm"
         },
         {
           "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/natural-machines/robot-control-sKmprIJTreoF1NG59amjzWZFSKLrUM.mp4",
           "type": "video",
-          "caption": "Robotic arm interface manual controls"
+          "caption": "Robot interface controls"
         },
         {
           "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/natural-machines/electronics-robot-OPLeZc7HpI3nXuj8TUuaOstTxzoGbq.jpeg",
           "type": "image",
-          "caption": "Very hacky electronics wiring"
+          "caption": "Very hacky electronics wiring :p"
         },
         {
           "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/natural-machines/robot-writing-j98iRW16OuHckoSKzvDYZWVSXlnDQc.webp",
@@ -176,6 +176,11 @@
     "media": {
       "heroImage": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/mongodb/Mobileapp-7VFvgbuxsjoowhQOyxQBuhr1PBk0r1.png",
       "gallery": [
+        {
+          "url": "https://www.youtube.com/watch?v=Qh1RMbdDwZc&list=PLepmM5Gcxwq9Upw3l2NIN-8sjH9W74Oqx&ab_channel=MongoDB",
+          "type": "youtube",
+          "caption": "Conference talk about the project"
+        }
       ]
     }
   },
