@@ -30,8 +30,7 @@ export function Header() {
       in manufacturing and mobility, I thrive at the intersection of engineering, 
       and data.
 
-      When I'm not solving problems, you'll find me experimenting with new tools, 
-      or sketching ideas that bring people and machines closer together.
+      When I'm not solving problems, you'll find me experimenting with new tools, sketching ideas, doing sports or reading.
       </p>
     </header>
   )
