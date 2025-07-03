@@ -44,7 +44,7 @@ export function ProjectsList({
         <span className="text-accent mr-2">*</span> {title}
       </h2>
       <div className="space-y-8">
-        {items.map((item, index) => (
+        {items.slice(0, 3).map((item, index) => (
           <div key={item.title} className="group">
             <Link href={`/projects/${item.slug}`}>
               <h3 className="text-md font-semibold mb-1 text-white group-hover:text-accent transition-colors duration-200">

@@ -3,10 +3,10 @@
     "title": "3-Axis Robotic Arm Control System",
     "slug": "robotic-arm-control",
     "shortDescription":
-      "3-axis robotic arm control system for the company Natural Machines Inc.",
+      "3-axis robotic arm control system.",
     "description":
       ["This was a project for the company Natural Machines Inc. They design, manufacture and sell a fully functional 3D Food Printer called Foodini. The objective of the project was to replicate the movements of the Foodini with a 3-axis robot with the use of the same electronics of the initial machine.\n\nI used Python to develop a program that would take the inputs of the Foodini and translate them to a code that would make the robot move the same way as the Foodini was intended to. This was made with a combination of Linear Algebra and Inverse Kinematics.\n\nFinally, the robot successfully followed the movements from the Foodini and to demonstrate it, I programmed the robot to write the logo of the company with a pen attached to it, as you can see in the images below."],
-    "role": "Creator",
+    "role": "Creator, Developer",
     "period": "2019",
     "achievements": [
       "Successfully replicated the movements of the Foodini with a 3-axis robot",
@@ -59,10 +59,10 @@
   {
     "title": "Hackathon: Venezuelan Healthcare System: Bot and Dashboard",
     "slug": "c4v-bot-hackathon",
-    "shortDescription": "Telegram Chatbot and Tableau Dashboard to inform about the status of Venezuelan hospitals",
+    "shortDescription": "Telegram Chatbot to inform about the status of Venezuelan hospitals.",
     "description":
     ["We built this project during the 2020 Data Analytics Hackathon organized by Code for Venezuela and Hult International Business School. The objective hackathon was to create a visualization dashboard to inform about the status of Venezuelan hospitals to the general public and press. The data we had was coming from weekly surveys filled by the hospitals reporting the current status of their services. For example, these hospitals reported their supply levels, if they had outages and how frequently, the beds available, etc. We took these data and created a 3 point system for each service of the hospital: Good, Intermediate or Bad. This data with the hospital and their services score was then uploaded to Big Query to be able to pull it and feed our Tableau Dashboard and our Telegram Chatbot. The project is available on Github: https://github.com/93arnaldo/c4v2020"],
-    "role": "Team Lead",
+    "role": "Team Lead, Developer",
     "period": "2020",
     "achievements": [
       "Awarded with 1st place in the Hackathon",
@@ -106,11 +106,11 @@
     }
   },
   {
-    "title": "Automotive Acoustic Based Real Time Diagnosis for machines using Vector Search",
+    "title": "Acoustic-Based Real Time Diagnosis for machines",
     "slug": "RPi-engine-acoustic-diagnostics",
     "shortDescription": "End-to-end engine diagnostic system using audio",
     "description":
-    ["Connected a Raspberry Pi with a Node.js server to MongoDB to monitor a toy engine in real time. Then, I placed a microphone to capture disturbed sounds and, using Vector Search, compared them to a normal/abnormal sound."],
+    ["Connected a Raspberry Pi with a Node.js server to MongoDB to monitor an engine in real time. Then, I placed a microphone to capture disturbed sounds and, using Vector Search, compared them to a normal/abnormal sound."],
     "role": "Creator/Developer",
     "period": "2024",
     "achievements": [
@@ -121,9 +121,15 @@
       "Improved vehicle diagnostics accuracy and efficiency"
     ],
     "technologies": [
+    "Raspberry Pi",
+    "Node.js",
+    "Swift",
+    "Ubuntu",
+    "Vector Search",
     "MongoDB",
     "Python",
     "AWS",
+    "Bedrock",
     "Git"],
     "href": "https://github.com/mongodb-industry-solutions/automotive-acoustic-diagnostics",
     "media": {
@@ -150,7 +156,7 @@
     "shortDescription": "iOS app using Swift to connect to MongoDB with a vehicle simulator",
     "description":
     ["Created an iOS app using Swift to connect to MongoDB with a vehicle simulator as digital twin"],
-    "role": "Creator/Developer",
+    "role": "Developer",
     "period": "2023",
     "achievements": [
       "Created an iOS app using Swift to connect to MongoDB with a vehicle simulator",
@@ -161,6 +167,7 @@
     "Swift", 
     "MongoDB",
     "Unity",
+    "C#",
     "Git",
     "AWS",
     "iOS",
@@ -178,7 +185,7 @@
     "shortDescription": "Leveraging MongoDB Atlas Vector Search for real-time audio diagnostics.",
     "description":
     ["Leveraging MongoDB Atlas Vector Search for real-time audio diagnostics."],
-    "role": "Creator/Developer",
+    "role": "Developer",
     "period": "2024",
     "achievements": [
       "Leveraged MongoDB Atlas Vector Search for real-time audio diagnostics",
