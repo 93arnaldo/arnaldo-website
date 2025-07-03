@@ -31,17 +31,17 @@
         {
           "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/natural-machines/robot-full-eZcq7Lfpk663M0fZ6BtGvNzyyahnvu.webp",
           "type": "image",
-          "caption": "Natural Machines Foodini 3D Food Printer interface screenshot"
+          "caption": "Robotic arm overview"
         },
         {
           "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/natural-machines/robot-control-sKmprIJTreoF1NG59amjzWZFSKLrUM.mp4",
           "type": "video",
-          "caption": "Natural Machines Foodini 3D Food Printer interface screenshot"
+          "caption": "Robotic arm interface manual controls"
         },
         {
           "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/natural-machines/electronics-robot-OPLeZc7HpI3nXuj8TUuaOstTxzoGbq.jpeg",
           "type": "image",
-          "caption": "Robotic arm writing company's logo"
+          "caption": "Very hacky electronics wiring"
         },
         {
           "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/natural-machines/robot-writing-j98iRW16OuHckoSKzvDYZWVSXlnDQc.webp",
@@ -51,13 +51,13 @@
         {
           "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/natural-machines/robot180-03QAEhzd0TqEHStp0SvL2yMRrTtfQD.mp4",
           "type": "video",
-          "caption": "Natural Machines Foodini 3D Food Printer interface screenshot"
+          "caption": "How everything started"
         }
       ]
     }
   },
   {
-    "title": "Venezuelan Healthcare System: Bot and Dashboard",
+    "title": "Hackathon: Venezuelan Healthcare System: Bot and Dashboard",
     "slug": "c4v-bot-hackathon",
     "shortDescription": "Telegram Chatbot and Tableau Dashboard to inform about the status of Venezuelan hospitals",
     "description":
@@ -106,6 +106,45 @@
     }
   },
   {
+    "title": "Automotive Acoustic Based Real Time Diagnosis for machines using Vector Search",
+    "slug": "RPi-engine-acoustic-diagnostics",
+    "shortDescription": "End-to-end engine diagnostic system using audio",
+    "description":
+    ["Connected a Raspberry Pi with a Node.js server to MongoDB to monitor a toy engine in real time. Then, I placed a microphone to capture disturbed sounds and, using Vector Search, compared them to a normal/abnormal sound."],
+    "role": "Creator/Developer",
+    "period": "2024",
+    "achievements": [
+      "Leveraged MongoDB Atlas Vector Search for real-time audio diagnostics",
+      "Developed a real-time audio-based AI diagnostics system",
+      "Improved vehicle diagnostics accuracy and efficiency",
+      "Created a real-time audio-based AI diagnostics system",
+      "Improved vehicle diagnostics accuracy and efficiency"
+    ],
+    "technologies": [
+    "MongoDB",
+    "Python",
+    "AWS",
+    "Git"],
+    "href": "https://github.com/mongodb-industry-solutions/automotive-acoustic-diagnostics",
+    "media": {
+      "heroVideo": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/mongodb/66673789-595E-4AB6-AC39-4F40C4A89E6E-waveMo4VdDHTEDnp1cOg1juDVGUfTq.MP4",
+      "gallery": [
+        {
+          "url": "https://youtu.be/aQNFAjJVDpY?si=vUEryaq99t6Ptefz&t=233",
+          "type": "youtube",
+          "caption": "Youtube video of the project"
+        },
+  
+        {
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/mongodb/high-level-arch-25uuA7Hcg1lqNf8lzEVxjrt3PBVazY.png",
+          "type": "image",
+          "caption": "High-level architecture diagram"
+        }
+        
+      ]
+    }
+  },
+  {
     "title": "iOS app using Swift to connect to MongoDB with a vehicle simulator",
     "slug": "mongodb-vehicle-simulator",
     "shortDescription": "iOS app using Swift to connect to MongoDB with a vehicle simulator",
@@ -128,28 +167,8 @@
     "SwiftUI"],
     "href": "https://github.com/mongodb-industry-solutions/Vehicle-Digital-Twin-Feedback-Loop",
     "media": {
-      "heroVideo": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/hackathon_telegram_bot-1_dvd-mvCxE5Ie9IaQcdSMMAMdTEe7KlJwVN.mp4",
+      "heroImage": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/mongodb/Mobileapp-7VFvgbuxsjoowhQOyxQBuhr1PBk0r1.png",
       "gallery": [
-        {
-          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/whatsapp-image-2020-02-18-at-5.20.01-pm-qVll6HFb1ah3qRS5QBQ2h7J0sIOUD6.jpeg",
-          "type": "image",
-          "caption": "1st place award"
-        },
-        {
-          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/hackathon-presentation-buanRGdnKuJxTvUlyBBMhddjveHfn2.mp4",
-          "type": "video",
-          "caption": "We launched the bot during the hackathon for everyone to use"
-        },
-        {
-          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/img_7428-7LNZfdfDleewn7kWPEBeRGtQa3BfTg.jpg",
-          "type": "image",
-          "caption": "Presenting the project to the judges"
-        },
-        {
-          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/img_7275-CNFmB3THwHyRuhP9bjuBkmceKxWbeD.jpg",
-          "type": "image",
-          "caption": "During the hackathon"
-        }
       ]
     }
   },
@@ -173,60 +192,37 @@
     "Git"],
     "href": "https://www.mongodb.com/docs/atlas/architecture/current/solutions-library/audio-based-AI-diagnostics/",
     "media": {
-      "heroVideo": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/hackathon_telegram_bot-1_dvd-mvCxE5Ie9IaQcdSMMAMdTEe7KlJwVN.mp4",
+      "heroImage": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/mongodb/architecture1-oHiG9fGYGkdsgXIDYtCusmXRuq8lQV.png",
       "gallery": [
-        {
-          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/whatsapp-image-2020-02-18-at-5.20.01-pm-qVll6HFb1ah3qRS5QBQ2h7J0sIOUD6.jpeg",
-          "type": "image",
-          "caption": "1st place award"
-        },
-        {
-          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/hackathon-presentation-buanRGdnKuJxTvUlyBBMhddjveHfn2.mp4",
-          "type": "video",
-          "caption": "We launched the bot during the hackathon for everyone to use"
-        },
-        {
-          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/img_7428-7LNZfdfDleewn7kWPEBeRGtQa3BfTg.jpg",
-          "type": "image",
-          "caption": "Presenting the project to the judges"
-        },
-        {
-          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/img_7275-CNFmB3THwHyRuhP9bjuBkmceKxWbeD.jpg",
-          "type": "image",
-          "caption": "During the hackathon"
-        }
+
       ]
     }
   },
   {
-    "title": "Acoustic Based Real Time Diagnosis for machines using Vector Search",
-    "slug": "automotive-acoustic-diagnostics",
-    "shortDescription": "Acoustic Based Real Time Diagnosis for machines using Vector Search",
+    "title": "Flight Operations Real-Time Analytics",
+    "slug": "mongodb-flight-analytics",
+    "shortDescription": "Real-time analytics for flight operations",
     "description":
-    ["Acoustic Based Real Time Diagnosis for machines using Vector Search"],
-    "role": "Creator/Developer",
+    ["Real-time analytics for flight operations"],
+    "role": "Mentor/Supervisor",
     "period": "2024",
     "achievements": [
-      "Leveraged MongoDB Atlas Vector Search for real-time audio diagnostics",
-      "Developed a real-time audio-based AI diagnostics system",
-      "Improved vehicle diagnostics accuracy and efficiency",
-      "Created a real-time audio-based AI diagnostics system",
-      "Improved vehicle diagnostics accuracy and efficiency"
+      "Mentored a team of 2 interns to develop a real-time analytics system for flight operations",
+      "Tracked the progress and help guide the interns to deliver the project on time",
+      "Provided feedback and guidance to the interns to improve the project"
     ],
     "technologies": [
-    "MongoDB",
-    "Python",
-    "AWS",
-    "Git"],
-    "href": "https://github.com/mongodb-industry-solutions/automotive-acoustic-diagnostics",
+    "Mentorship and guidance"],
+    "href": "https://github.com/mongodb-industry-solutions/leafy-airline/tree/main",
     "media": {
-      "heroVideo": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/hackathon_telegram_bot-1_dvd-mvCxE5Ie9IaQcdSMMAMdTEe7KlJwVN.mp4",
+      "heroYouTube": "https://youtu.be/RgreCE1eMkU?si=GD8OcVwrRNiQPf1H",
       "gallery": [
         {
-          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/hackathon/whatsapp-image-2020-02-18-at-5.20.01-pm-qVll6HFb1ah3qRS5QBQ2h7J0sIOUD6.jpeg",
+          "url": "https://6jqlinwweul2doqr.public.blob.vercel-storage.com/mongodb/flight-operations-demo-nYB1vrQBM7DeHEu6EGKhtjCiNSVzJi.png",
           "type": "image",
-          "caption": "1st place award"
+          "caption": "Image of the demo"
         }
+
       ]
     }
   }

@@ -3,6 +3,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { ArrowUpLeft, ExternalLink } from "lucide-react"
 import { ProjectItem } from "../../components/projects-list"
+import { YouTubeEmbed } from "../../components/youtube-embed"
 import { Metadata } from "next"
 
 // Import projects data
@@ -71,29 +72,39 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
       </div>
 
       {/* Hero Media */}
-      {(project.media?.heroImage || project.media?.heroVideo) && (
+      {(project.media?.heroImage || project.media?.heroVideo || project.media?.heroYouTube) && (
         <div className="mb-8">
-          <div className="relative aspect-video rounded-lg overflow-hidden">
-            {project.media?.heroVideo ? (
+          <div className="relative rounded-lg overflow-hidden">
+            {project.media?.heroYouTube ? (
+              <YouTubeEmbed
+                url={project.media.heroYouTube}
+                title={`${project.title} hero video`}
+                className="w-full"
+              />
+            ) : project.media?.heroVideo ? (
               <video
                 src={project.media.heroVideo}
                 autoPlay
                 loop
                 muted
                 playsInline
-                className="w-full h-full object-cover rounded-lg"
+                controls
+                className="w-full rounded-lg max-h-[70vh] object-contain"
                 preload="auto"
               >
                 Your browser does not support the video tag.
               </video>
             ) : project.media?.heroImage ? (
-              <Image
-                src={project.media.heroImage}
-                alt={`${project.title} hero image`}
-                fill
-                className="object-cover"
-                priority
-              />
+              <div className="relative w-full">
+                <Image
+                  src={project.media.heroImage}
+                  alt={`${project.title} hero image`}
+                  width={1200}
+                  height={800}
+                  className="w-full h-auto rounded-lg"
+                  priority
+                />
+              </div>
             ) : null}
           </div>
         </div>
@@ -178,20 +189,29 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
             {project.media.gallery.map((item, index) => (
               <div key={index} className="group">
                 {item.type === 'image' ? (
-                  <div className="relative aspect-video rounded-lg overflow-hidden">
+                  <div className="relative w-full">
                     <Image
                       src={item.url}
                       alt={item.caption || `${project.title} image ${index + 1}`}
-                      fill
-                      className="object-cover transition-transform duration-300 group-hover:scale-105"
+                      width={1200}
+                      height={800}
+                      className="w-full h-auto rounded-lg transition-transform duration-300 group-hover:scale-105"
+                    />
+                  </div>
+                ) : item.type === 'youtube' ? (
+                  <div className="relative w-full">
+                    <YouTubeEmbed
+                      url={item.url}
+                      title={item.caption || `${project.title} video ${index + 1}`}
+                      className="w-full"
                     />
                   </div>
                 ) : (
-                  <div className="relative aspect-video rounded-lg overflow-hidden">
+                  <div className="relative w-full">
                     <video
                       src={item.url}
                       controls
-                      className="w-full h-full object-cover rounded-lg"
+                      className="w-full rounded-lg"
                       preload="metadata"
                     >
                       Your browser does not support the video tag.

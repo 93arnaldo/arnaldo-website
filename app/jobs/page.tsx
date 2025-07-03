@@ -35,7 +35,7 @@ function WorkItemComponent({ work }: { work: WorkItem }) {
             <span>{work.period}</span>
           </div>
           
-          {work.achievements && work.achievements.length > 0 && (
+          {/* {work.achievements && work.achievements.length > 0 && (
             <div className="mt-3">
               <h4 className="text-sm font-medium text-gray-300 mb-1">Key Achievements</h4>
               <ul className="space-y-1">
@@ -63,7 +63,7 @@ function WorkItemComponent({ work }: { work: WorkItem }) {
                 ))}
               </div>
             </div>
-          )}
+          )} */}
         </div>
         <div className="flex items-center gap-3 sm:gap-4 sm:mt-0 mt-2">
           <Link

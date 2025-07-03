@@ -55,4 +55,58 @@
       "aws stack"
     ]
   }
+  ,
+  {
+    "title": "WWP Beauty",
+    "role": "Data Science Freelance Project",
+    "period": "Aug 2022 - Feb 2023",
+    "description": "Sutomated financial and inventory reports and consolidated ERP data",
+    "href": "https://wwpbeauty.com/",
+    "achievements": [
+      "-"
+    ],
+    "technologies": [
+      "mongodb"
+    ]
+  },
+  {
+    "title": "1build (YC W20) - Now called Handoff",
+    "role": "Data Engineer, Data Science and Revenue Ops Manager",
+    "period": "Jun 2020 - Aug 2022",
+    "description": "Various roles in the company, from data engineer to data science and revenue ops manager. Always working with Data and AI",
+    "href": "https://www.ycombinator.com/companies/handoff",
+    "achievements": [
+      "-"
+    ],
+    "technologies": [
+      "mongodb"
+    ]
+  },
+  {
+    "title": "Natural Machines Inc.",
+    "role": "Robotics Engineer - Volunteered",
+    "period": "Jun 2019 - Sep 2019",
+    "description": "3D Food Printer Robotics Engineer - Volunteered to help the company with their 3D Food Printer project",
+    "href": "https://www.naturalmachines.com/",
+    "achievements": [
+      "-"
+    ],
+    "technologies": [
+      "mongodb"
+    ]
+  },
+  {
+    "title": "HP Inc.",
+    "role": "ISR and Data Analyst",
+    "period": "Jun 2017 - May 2019",
+    "description": "ISR and Data Analyst - Worked on the ISR team to analyze sales data and improve our sales strategies",
+    "href": "https://www.hp.com/",
+    "achievements": [
+      "-"
+    ],
+    "technologies": [
+      "mongodb"
+    ]
+  }
+  
 ] 

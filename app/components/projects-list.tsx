@@ -14,11 +14,12 @@ export type ProjectItem = {
   media?: {
     heroImage?: string
     heroVideo?: string
+    heroYouTube?: string
     images?: string[]
     videos?: string[]
     gallery?: Array<{
       url: string
-      type: 'image' | 'video'
+      type: 'image' | 'video' | 'youtube'
       caption: string
     }>
   }
