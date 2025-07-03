@@ -20,7 +20,7 @@ export function Header() {
         </div>
       </div>
       <p className="leading-relaxed animate-fade-in-up text-justify">  
-        I like rowing, asking questions and writing code, but not at the same time.
+        I like running, asking questions and writing code, but idealy not at the same time.
       </p>
       <p className="leading-relaxed animate-fade-in-up text-justify">
       With a foundation in mechanical engineering and an MSc in 
