@@ -23,7 +23,7 @@ export function Header() {
         I like running, asking questions and writing code, but idealy not at the same time.
       </p>
       <p className="leading-relaxed animate-fade-in-up text-justify">
-      With a foundation in mechanical engineering and an MSc in 
+      With a foundation in mechanical engineering and an MSc 
       in data analytics, I specialize in building intelligent, 
       real-world systems that bridge hardware and software. 
       From developing robotic arms to deploying machine learning models 
