@@ -20,17 +20,17 @@ export function Header() {
         </div>
       </div>
       <p className="leading-relaxed animate-fade-in-up text-justify">  
-        I like running, asking questions and writing code, but not at the same time.
+        I like running, asking questions and writing code, but not at the same time :)
       </p>
       <p className="leading-relaxed animate-fade-in-up text-justify">
       With a foundation in mechanical engineering and an MSc 
       in data analytics, I specialize in building and help build
-      systems that bridge the hardware and software worlds. 
-      From programming robotic arms or deploying machine learning models 
-      to guide product development through user understanding with analytics,
+      systems that bridge hardware and software. 
+      From programming robots or deploying machine learning models 
+      to driving product development through user analytics and understanding.
       I thrive at the intersection of engineering, data and product.
 
-      When I'm not solving problems, you'll find me experimenting with new tools, sketching ideas, doing sports or reading.
+      When I'm not solving problems, you'll find me learning something new, mountain biking, running or reading.
       </p>
     </header>
   )
