@@ -16,19 +16,14 @@ export function Header() {
         </div>
         <div className="flex items-center gap-2">
           <Building2 className="w-4 h-4" />
-          Founder @ Sastre // PM @ Schneider Electric
+          Co-Founder @ Enera 
         </div>
       </div>
       <p className="leading-relaxed animate-fade-in-up text-justify">  
         I like running, asking questions and writing code, but not at the same time :)
       </p>
       <p className="leading-relaxed animate-fade-in-up text-justify">
-      With a foundation in mechanical engineering and an MSc 
-      in data analytics, I specialize in building and help build
-      systems that bridge hardware and software. 
-      From programming robots or deploying machine learning models 
-      to driving product development through user analytics and understanding.
-      I thrive at the intersection of engineering, data and product.
+      I thrive at the intersection of engineering, data and product. Currenly building Enera, a voice AI helpline for EV charging stations.
 
       When I'm not solving problems, you'll find me learning something new, mountain biking, running or reading.
       </p>

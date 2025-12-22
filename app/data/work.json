@@ -1,5 +1,23 @@
 [
   {
+    "title": "Enera",
+    "role": "Co-Founder & CTO",
+    "period": "Sep 2025 - present",
+    "description": "Voice AI helpline for EV charging stations",
+    "href": "https://getenera.com",
+    "achievements": [
+      "on the works... :)"
+    ],
+    "technologies": [
+      "typescript",
+      "next.js",
+      "tailwind css",
+      "shadcn",
+      "OCPP",
+      "voice AI"
+    ]
+  },
+  {
     "title": "Sastre",
     "role": "Founder",
     "period": "Feb 2025 - present",
@@ -23,8 +41,8 @@
   },
   {
     "title": "Schneider Electric",
-    "role": "Product Manager",
-    "period": "Aug 2024 - present",
+    "role": "PrincipalProduct Manager",
+    "period": "Aug 2024 - Dec 2025",
     "description": "Building the Cloud Data Platform for Schneider Electric's IoT products",
     "href": "https://www.se.com/ww/en/work/campaign/innovation/platform/",
     "achievements": [
@@ -36,7 +54,7 @@
   },
   {
     "title": "MongoDB",
-    "role": "Technical Solutions Consultant",
+    "role": "Solutions Engineer",
     "period": "Feb 2023 - Aug 2024",
     "description": "SME for MongoDB in the Manufacturing & Automotive Industry",
     "href": "https://www.mongodb.com/",
@@ -58,7 +76,7 @@
   ,
   {
     "title": "WWP Beauty",
-    "role": "Data Science Freelance Project",
+    "role": "Data Science Freelancer",
     "period": "Aug 2022 - Feb 2023",
     "description": "Automated financial and inventory reports and consolidated ERP data",
     "href": "https://wwpbeauty.com/",
